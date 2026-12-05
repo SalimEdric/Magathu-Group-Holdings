@@ -2,9 +2,9 @@
 
 Strength in unity. Power in service.
 
-## Live Website
+## Official Website
 
-https://magathu-group-holdings.thatomefane10.workers.dev/
+https://magathuholdings.co.za/
 
 ## About the Project
 
@@ -59,6 +59,8 @@ MagathuGroupHoldings/
 ├── images/
 │
 ├── index.html
+├── robots.txt
+├── sitemap.xml
 ├── styles.css
 │
 └── README.md
@@ -68,11 +70,11 @@ MagathuGroupHoldings/
 
 ## Deployment
 
-The website is publicly accessible through Cloudflare infrastructure.
+The website is hosted on Cloudflare infrastructure.
 
-**Production URL:**
+**Official website:**
 
-https://magathu-group-holdings.thatomefane10.workers.dev/
+https://magathuholdings.co.za/
 
 ## Development Objectives
 
@@ -84,7 +86,7 @@ https://magathu-group-holdings.thatomefane10.workers.dev/
 
 ## Future Improvements
 
-- Search engine optimisation.
+- Google Search Console setup and indexing monitoring.
 - Improved website performance and accessibility.
 - Online quotation request functionality.
 - Project portfolio and completed-work gallery.

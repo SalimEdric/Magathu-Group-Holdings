@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://magathuholdings.co.za/sitemap.xml
